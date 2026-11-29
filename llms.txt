@@ -1,0 +1,26 @@
+# Claudexplica
+
+> Guía gratis en español para crear con Claude paso a paso: 41 recetas para vídeos sin cámara, tienda online, voz y agentes, WhatsApp, redes y más.
+
+Claudexplica (@claudexplica) es un canal en español, sin presentador, que enseña a crear con Claude paso a paso. Cuenta no oficial, sin relación con Anthropic.
+
+- La guía completa, en texto: https://claudexplica.xyz/guia.md (versión D13, del 28 de noviembre de 2026)
+- La misma guía, en HTML: https://claudexplica.xyz/guia/
+- La página que abre Claude con el mensaje ya escrito: https://claudexplica.xyz/
+
+## Partes de la guía
+
+- [Lo primero: qué quieres crear](https://claudexplica.xyz/guia/#lo-primero-que-quieres-crear)
+- [Parte A. Un vídeo sin salir en cámara, con Revid](https://claudexplica.xyz/guia/#parte-a)
+- [Parte B. Editar un vídeo que ya has grabado, con Submagic](https://claudexplica.xyz/guia/#parte-b)
+- [Parte C. Un vídeo con presentador, con HeyGen](https://claudexplica.xyz/guia/#parte-c)
+- [Parte D. Una tienda online o un producto digital, con Shopify](https://claudexplica.xyz/guia/#parte-d)
+- [Parte E. Voz y agentes, con ElevenLabs](https://claudexplica.xyz/guia/#parte-e)
+- [Parte F. Tus redes sociales, con Zernio](https://claudexplica.xyz/guia/#parte-f)
+- [Parte G. Una web, una presentación o imágenes](https://claudexplica.xyz/guia/#parte-g)
+- [Parte H. El WhatsApp de tu negocio, con Wassenger](https://claudexplica.xyz/guia/#parte-h)
+- [Parte I. Guiones, plan de contenido y mini apps, con Claude solo](https://claudexplica.xyz/guia/#parte-i)
+- [Parte J. Lo que funciona en tu competencia y en tu zona, con Apify](https://claudexplica.xyz/guia/#parte-j)
+- [Parte K. Qué se busca y qué vídeos se salen en tu tema, con vidIQ](https://claudexplica.xyz/guia/#parte-k)
+- [Parte L. La web de tu competencia y la tuya, con Firecrawl](https://claudexplica.xyz/guia/#parte-l)
+- [Si algo no sale](https://claudexplica.xyz/guia/#si-algo-no-sale)

@@ -1,4 +1,4 @@
-# Cada vez que cambia la guía (o la página), rehace guia/index.html, sitemap.xml y robots.txt y los sube.
+# Cada vez que cambia la guía (o la página), rehace guia/index.html, sitemap.xml, robots.txt y llms.txt y los sube.
 # Así la versión en HTML y el sitemap nunca se quedan atrás, la cambie quien la cambie.
 name: Guía en HTML y sitemap
 
@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add guia/index.html sitemap.xml robots.txt
+          git add guia/index.html sitemap.xml robots.txt llms.txt
           if git diff --cached --quiet; then
             echo "Ya estaba al día."
           else
